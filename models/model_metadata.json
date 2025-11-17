@@ -1,0 +1,33 @@
+{
+    "model_type": "XGBoost",
+    "save_date": "2025-10-28T11:29:59.001659",
+    "features": 13,
+    "parameters": {
+        "n_estimators": 188,
+        "max_depth": 8,
+        "learning_rate": 0.1043249920117583,
+        "subsample": 0.7427669496835252,
+        "colsample_bytree": 0.8243389588623452,
+        "scale_pos_weight": 2.332403154707785,
+        "reg_alpha": 0.21086058370645014,
+        "reg_lambda": 0.05853463030883152,
+        "min_child_weight": 1
+    },
+    "metrics": {
+        "accuracy": 0.7308,
+        "precision": 0.30159256801592566,
+        "recall": 0.607620320855615,
+        "f1": 0.4031042128603104,
+        "roc_auc": 0.7542342452246441,
+        "confusion_matrix": [
+            [
+                6399,
+                2105
+            ],
+            [
+                587,
+                909
+            ]
+        ]
+    }
+}

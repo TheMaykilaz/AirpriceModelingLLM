@@ -1,0 +1,112 @@
+{
+    "timestamp": "2025-10-28T01:14:14.478993",
+    "models_trained": [
+        "LogisticRegression",
+        "RandomForest",
+        "XGBoost"
+    ],
+    "metrics": {
+        "LogisticRegression_train": {
+            "accuracy": 0.61,
+            "precision": 0.22141119221411193,
+            "recall": 0.6389167502507522,
+            "f1": 0.3288590604026846,
+            "roc_auc": 0.6593111369108402,
+            "confusion_matrix": [
+                [
+                    20578,
+                    13440
+                ],
+                [
+                    2160,
+                    3822
+                ]
+            ]
+        },
+        "LogisticRegression_test": {
+            "accuracy": 0.6138,
+            "precision": 0.22333956969130028,
+            "recall": 0.6383689839572193,
+            "f1": 0.33090783090783094,
+            "roc_auc": 0.6592869869982544,
+            "confusion_matrix": [
+                [
+                    5183,
+                    3321
+                ],
+                [
+                    541,
+                    955
+                ]
+            ]
+        },
+        "RandomForest_train": {
+            "accuracy": 0.99985,
+            "precision": 0.999164717674574,
+            "recall": 0.9998328318288198,
+            "f1": 0.9994986631016043,
+            "roc_auc": 0.999989903962382,
+            "confusion_matrix": [
+                [
+                    34013,
+                    5
+                ],
+                [
+                    1,
+                    5981
+                ]
+            ]
+        },
+        "RandomForest_test": {
+            "accuracy": 0.8524,
+            "precision": 0.5413223140495868,
+            "recall": 0.0875668449197861,
+            "f1": 0.15074798619102417,
+            "roc_auc": 0.7793104440313712,
+            "confusion_matrix": [
+                [
+                    8393,
+                    111
+                ],
+                [
+                    1365,
+                    131
+                ]
+            ]
+        },
+        "XGBoost_train": {
+            "accuracy": 0.8016,
+            "precision": 0.4227179243790539,
+            "recall": 0.8933467067870278,
+            "f1": 0.5738831615120275,
+            "roc_auc": 0.9157285951373235,
+            "confusion_matrix": [
+                [
+                    26720,
+                    7298
+                ],
+                [
+                    638,
+                    5344
+                ]
+            ]
+        },
+        "XGBoost_test": {
+            "accuracy": 0.7326,
+            "precision": 0.316167290886392,
+            "recall": 0.6771390374331551,
+            "f1": 0.43106382978723407,
+            "roc_auc": 0.7773319397351859,
+            "confusion_matrix": [
+                [
+                    6313,
+                    2191
+                ],
+                [
+                    483,
+                    1013
+                ]
+            ]
+        }
+    }
+}
