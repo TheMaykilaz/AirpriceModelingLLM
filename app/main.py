@@ -4,7 +4,7 @@ FastAPI main application
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.database import engine, Base
-from app import training, predict, schema
+from app import training, predict, schema, monitor
 
 # Create database tables
 Base.metadata.create_all(bind=engine)
@@ -28,6 +28,7 @@ app.add_middleware(
 app.include_router(training.router)
 app.include_router(predict.router)
 app.include_router(schema.router)
+app.include_router(monitor.router)
 
 
 @app.get("/")
@@ -39,6 +40,8 @@ def root():
         "endpoints": {
             "train": "/train-model (POST)",
             "predict": "/predict (POST)",
+            "monitor": "/monitor (GET) - Generate monitoring dashboard",
+            "monitor_save": "/monitor/save (GET) - Save monitoring dashboard to file",
             "schema": "/schema (GET) - Get database structure",
             "schema_table": "/schema/{table_name} (GET) - Get specific table structure",
             "docs": "/docs"
